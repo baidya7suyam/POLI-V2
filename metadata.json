@@ -1,0 +1,6 @@
+{
+  "name": "Poli — Make your mark",
+  "description": "Book nail, hair, skincare, and bridal appointments on iPhone and Android with 10–20% eSewa QR advance confirmation and Poli Mark rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
